@@ -1,0 +1,1 @@
+{"name":"pay-calculator","version":"1.0.0","private":true,"main":"index.js","scripts":{"start":"expo start","android":"expo start --android","test":"node --test tests/*.test.js"},"dependencies":{"expo":"~54.0.33","react":"19.1.0","react-native":"0.81.5","react-native-safe-area-context":"~5.6.0"}}
